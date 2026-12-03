@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Motion</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 24px; }
+      .card {
+        width: 220px;
+        padding: 18px;
+        border: 1px solid #aaa;
+        transition: transform .3s, box-shadow .3s;
+      }
+      .card:hover {
+        transform: translateY(-6px) scale(1.02);
+        box-shadow: 0 6px 14px #bbb;
+      }
+      button { padding: 10px 16px; transition: background .25s, transform .25s; }
+      button:hover { background: #ddd; transform: scale(1.05); }
+      .badge {
+        display: inline-block;
+        padding: 8px;
+        background: #eee;
+        animation: pulse 2s infinite alternate;
+      }
+      @keyframes pulse {
+        from { opacity: .55; transform: scale(.96); }
+        to   { opacity: 1;   transform: scale(1); }
+      }
+      img { width: 120px; transition: transform .4s; }
+      img:hover { transform: rotate(4deg); }
+    </style>
+  </head>
+  <body>
+    <h1>Transforms, Transitions and Animation</h1>
+    <article class="card">
+      <h2>Course Card</h2>
+      <p>Hover to lift the card.</p>
+      <button>Explore</button>
+    </article>
+    <p class="badge">New course</p>
+    <!-- Place campus.jpg in this folder. -->
+    <p><img src="campus.jpg" alt="Campus building"></p>
+  </body>
+</html>

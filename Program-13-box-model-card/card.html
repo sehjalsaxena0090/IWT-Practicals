@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { font-family: Arial, sans-serif; margin: 24px; background: #f4f4f4; }
+      .card {
+        width: 280px;
+        min-height: 300px;
+        margin: 20px auto;
+        padding: 18px;
+        border: 1px solid #bbb;
+        background: white;
+      }
+      .photo { height: 130px; background: #ddd; }
+      .card h2 { margin: 12px 0 6px; font-size: 20px; }
+      .price { font-weight: bold; color: #14643b; }
+      button { padding: 8px 14px; border: 0; background: #222; color: white; }
+    </style>
+  </head>
+  <body>
+    <article class="card">
+      <div class="photo" role="img" aria-label="Product image"></div>
+      <h2>Wireless Headphones</h2>
+      <p>Comfortable headphones for daily use.</p>
+      <p class="price">Price: Rs. 1,499</p>
+      <button type="button">View details</button>
+    </article>
+  </body>
+</html>

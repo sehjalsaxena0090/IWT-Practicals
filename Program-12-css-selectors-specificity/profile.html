@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors</title>
+    <style>
+      body { font-family: Arial, sans-serif; color: #222; }
+      p { color: #444; }                         /* element selector */
+      .profile { background: #eef; padding: 10px; }        /* class selector */
+      #student-name { color: navy; }                         /* ID selector */
+      input[type="email"] { border: 1px solid #777; }  /* attribute selector */
+      .profile p { font-size: 16px; }                  /* combined selector */
+      #student-name { color: darkgreen; }    /* later rule wins: same specificity */
+    </style>
+  </head>
+  <body>
+    <h1 id="student-name">Student Profile</h1>
+    <div class="profile">
+      <p>Name: Sehjal Saxena</p>
+      <p>Course: B.E. CSE</p>
+      <label>Email:
+        <input type="email" value="sehjal@example.com">
+      </label>
+    </div>
+    <p>The body font and color are inherited where not overridden.</p>
+  </body>
+</html>

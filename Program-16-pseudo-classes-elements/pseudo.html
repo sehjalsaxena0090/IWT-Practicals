@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Pseudo Classes and Elements</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 24px; }
+      a { color: navy; }
+      a:hover { color: crimson; text-decoration: none; }
+      li:first-child { font-weight: bold; }
+      li:nth-child(even) { background: #eee; }
+      .note { position: relative; padding: 12px; border: 1px solid #bbb; }
+      .note::before { content: "NOTE: "; font-weight: bold; color: #444; }
+      .note::after {
+        content: " (Read carefully)";
+        font-style: italic;
+        color: #555;
+      }
+      button:hover { background: #ddd; }
+      input:focus { outline: 2px solid navy; }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Pseudo Selectors</h1>
+    <p><a href="#list">Hover over this link</a></p>
+    <ul id="list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Bootstrap</li>
+    </ul>
+    <p class="note">Pseudo-elements add content without changing the HTML.</p>
+    <label>Search: <input type="text"></label>
+    <button>Search</button>
+  </body>
+</html>

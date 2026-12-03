@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: Arial, sans-serif; font-size: 1rem; }
+      header { padding: 1rem; background: #222; color: white; }
+      main {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 1rem;
+        padding: 1rem;
+      }
+      article, aside { padding: 1rem; border: 1px solid #bbb; }
+      h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+
+      @media (max-width: 768px) {
+        main { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 480px) {
+        body { font-size: .95rem; }
+        header, main { padding: .75rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Campus News</h1>
+    </header>
+    <main>
+      <article>
+        <h2>New Technology Lab Opens</h2>
+        <p>The college has opened a new student technology lab.</p>
+      </article>
+      <aside>
+        <h2>Latest Updates</h2>
+        <ul>
+          <li>Club registrations</li>
+          <li>Workshop schedule</li>
+          <li>Exam notices</li>
+        </ul>
+      </aside>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+      header, footer, nav { background: #eee; padding: 16px; }
+      nav a { margin-right: 16px; }
+      main { padding: 18px; }
+      .card { border: 1px solid #bbb; padding: 12px; margin: 10px 0; }
+      label { display: block; margin-top: 8px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Student Portal</h1>
+      <p>Welcome to your dashboard.</p>
+    </header>
+    <nav aria-label="Main navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+    <main>
+      <section id="dashboard">
+        <h2>Dashboard</h2>
+        <div class="card">
+          <h3>Course Updates</h3>
+          <p>Check your timetable and notices.</p>
+          <button onclick="showNotice()">Show notice</button>
+          <p id="notice" aria-live="polite"></p>
+        </div>
+      </section>
+      <section id="feedback">
+        <h2>Feedback</h2>
+        <form id="feedbackForm">
+          <label for="msg">Your feedback</label>
+          <textarea id="msg" required></textarea>
+          <button>Send</button>
+        </form>
+        <p id="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <footer>
+      <p>Student Services</p>
+    </footer>
+    <script>
+      function showNotice() {
+        document.getElementById('notice').textContent = 'No new notices.';
+      }
+      document.getElementById('feedbackForm')
+        .addEventListener('submit', function (e) {
+          e.preventDefault();
+          document.getElementById('status').textContent =
+            'Feedback recorded locally.';
+        });
+    </script>
+  </body>
+</html>

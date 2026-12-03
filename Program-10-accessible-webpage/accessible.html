@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible College Page</title>
+    <style>
+      body { font-family: Arial, sans-serif; line-height: 1.6; margin: 24px; }
+      a:focus, button:focus, input:focus {
+        outline: 3px solid #2457c5;
+        outline-offset: 2px;
+      }
+      .skip { position: absolute; left: -9999px; }
+      .skip:focus { left: 8px; }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header>
+      <!-- Place college-logo.png in this folder. -->
+      <img src="college-logo.png" alt="College logo" width="100">
+      <h1>College Information</h1>
+    </header>
+    <nav aria-label="Primary navigation">
+      <a href="#courses">Courses</a> | <a href="#contact">Contact</a>
+    </nav>
+    <main id="main">
+      <section id="courses">
+        <h2>Courses</h2>
+        <article>
+          <h3>Web Technologies</h3>
+          <p>Learn to build accessible webpages.</p>
+        </article>
+      </section>
+      <section id="contact">
+        <h2>Contact us</h2>
+        <form>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email"
+                 required>
+          <button type="submit">Send enquiry</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>Use Tab to move through links and form controls.</p>
+    </footer>
+  </body>
+</html>

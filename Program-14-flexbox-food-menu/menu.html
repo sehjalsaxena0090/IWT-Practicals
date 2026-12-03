@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { font-family: Arial, sans-serif; margin: 20px; }
+      .menu {
+        display: flex;
+        flex-flow: row wrap;
+        gap: 16px;
+        justify-content: center;
+        align-items: stretch;
+      }
+      .item {
+        flex: 1 1 220px;
+        max-width: 300px;
+        border: 1px solid #bbb;
+        padding: 16px;
+      }
+      .item h2 { margin-top: 0; }
+      .price { font-weight: bold; }
+      @media (max-width: 500px) {
+        .menu { flex-direction: column; }
+        .item { max-width: none; width: 100%; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Campus Food Menu</h1>
+    <main class="menu">
+      <article class="item">
+        <h2>Veg Sandwich</h2>
+        <p>Fresh vegetables and cheese.</p>
+        <p class="price">Rs. 90</p>
+      </article>
+      <article class="item">
+        <h2>Masala Dosa</h2>
+        <p>Crispy dosa with potato filling.</p>
+        <p class="price">Rs. 120</p>
+      </article>
+      <article class="item">
+        <h2>Fruit Bowl</h2>
+        <p>Seasonal fresh fruit.</p>
+        <p class="price">Rs. 80</p>
+      </article>
+    </main>
+  </body>
+</html>

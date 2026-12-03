@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.5; }
+header, footer { padding: 16px; background: #eee; }
+main { padding: 20px; }
+nav { padding: 12px; }
+img { max-width: 100%; height: auto; }
+a:focus { outline: 2px solid navy; }
