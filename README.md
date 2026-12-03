@@ -13,7 +13,7 @@ This repository contains all 24 experiments from my IWT practical file: HTML5, C
 
 Open [`index.html`](index.html) in the root. It links to every HTML experiment.
 
-When hosted on GitHub Pages it is available at `https://<your-username>.github.io/<repository-name>/`.
+It is also available at `https://sehjalsaxena0090.github.io/IWT-Practicals/`.
 
 ## Repository structure
 
